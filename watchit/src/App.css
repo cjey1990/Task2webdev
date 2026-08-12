@@ -1,0 +1,128 @@
+/* === BASE LAYOUT === */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Header matching wireframe */
+.site-header {
+  background: #ccc;
+  padding: 0.75rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: bold;
+  text-decoration: none;
+  color: black;
+}
+
+.main-nav a {
+  margin: 0 0.75rem;
+  text-decoration: none;
+  color: black;
+  font-size: 0.9rem;
+}
+
+.search-button {
+  background: #ddd;
+  border: 1px solid #666;
+  padding: 0.3rem 1rem;
+  border-radius: 4px;
+}
+
+/* === MOVIE LAYOUT === */
+.full-width {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+/* Movie card — matches wireframe: poster + text + button */
+.movie-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  border: 1px solid #999;
+  box-shadow: 4px 6px 8px rgba(0,0,0,0.2);
+  padding: 1rem;
+  background: white;
+}
+
+.movie-poster {
+  width: 180px;
+  height: auto;
+  object-fit: cover;
+  border: 1px solid #666;
+}
+
+.movie-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-info h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.movie-info p {
+  font-size: 0.9rem;
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.watch-button {
+  align-self: flex-start;
+  background: #ddd;
+  border: 1px solid #666;
+  padding: 0.4rem 1.2rem;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* === MODAL STYLES === */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.watch-modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .movie-grid {
+    grid-template-columns: 1fr;
+  }
+  .movie-card {
+    flex-direction: column;
+  }
+  .movie-poster {
+    width: 100%;
+    max-width: 250px;
+  }
+}

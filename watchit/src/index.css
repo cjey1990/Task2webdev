@@ -1,0 +1,23 @@
+/* Define global reusable color/spacing variables */
+:root {
+  --ink: #07020d;
+  --surface: #ffffff;
+  --page: #e0e0e0; /* light gray like wireframe background */
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
